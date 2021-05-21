@@ -18,16 +18,16 @@ You can set the default action of skip times by opening the Aniskip icon. By def
 
 ## Submit Menu
 
-The submit menu can be used to submit skip times. Upon opening the menu, the start time is set to the current player time and the end time is set the start time plus ninety seconds (usual opening and ending length). Submitting a skip time will allow it to be received by others.
+The submit menu can be used to submit skip times. Upon opening the menu, the start time is set to the current player time and the end time is set the start time +90s (usual opening and ending length). Submitting a skip time will allow it to be received by others.
 
 ![submit_menu](https://i.imgur.com/MQ7yoh2.gif)
 
-- You can fine-tune the start and end time using the forward and backward buttons. These buttons will seek the currently selected time (start time or end time) +- 0.25s. You can also use the keys `j` and `k` to move the selected time 0.25 forwards and backwards respectively. Using the shift key with `j` or `k` will move the currently selected time by 0.1s.
-- The `preview` button shows you what the skip time will look like when auto skipped. Use this check if the skip time before submission.
+- You can fine-tune the start and end time using the forward and backward buttons. These buttons will seek the currently selected time (start time or end time) +- 0.25s. You can also use the keys `j` and `k` to move the selected time 0.25s forwards and backwards respectively. Using the shift key with `j` or `k` will move the currently selected time by 0.1s.
+- The `preview` button shows you what the skip time will look like when auto skipped. Use this check the skip time before submission.
 - The `now` button will set the currently selected time to the current player time.
 - The `end` button will set the currently selected time to the ending of the episode.
 - The skip type drop-down allows you to pick the type of skip time (opening or ending).
-- Submit button will add the skip time to the player and submit it to the server for everyone else to use.
+- Submit button will add the skip time to the player and submit it to the server for everyone to use.
 
 ## Vote Menu
 
