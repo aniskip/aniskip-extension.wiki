@@ -31,8 +31,8 @@ The submit menu can be used to submit skip times. Upon opening the menu, the sta
 
 ## Vote Menu
 
-The vote menu will allow you to vote on skip times. This will allow you to remove badly edited skip times and upvote the good ones.
+The vote menu will allow you to vote on skip times. This will allow you to remove badly annotated skip times and upvote the good ones.
 
 ![vote_menu](https://i.imgur.com/GUYEkvw.gif)
 
-Pressing the upvote button will add one vote for the skip time. This will allow the skip time to appear more often compared to other skip times of the same type. Downvoting will remove the skip time from the player and will mark it as badly edited.
+Pressing the upvote button will add one vote for the skip time. This will allow the skip time to appear more often compared to other skip times of the same type. Downvoting will remove the skip time from the player and will mark it as badly annotated.
