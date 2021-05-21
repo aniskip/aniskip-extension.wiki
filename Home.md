@@ -16,7 +16,7 @@ Aniskip has support websites such as Crunchyroll, 9Anime, GOGOAnime and many mor
 Aniskip allows you to skip over anime openings and endings by adding a skip opening / ending button. The extension also auto skips if specified by the user. The skip times are crowdsourced and once someone submits a skip time, it will be available for everyone else who has the extension.
 
 ## Supported Websites
-If you'd like support for a website, create an issue [here](https://github.com/lexesjan/typescript-aniskip-extension/issues/new/choose).
+If you'd like to request support for a website, create an issue [here](https://github.com/lexesjan/typescript-aniskip-extension/issues/new/choose).
 
 | Website     | Players Supported         |
 |-------------|---------------------------|
