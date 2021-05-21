@@ -1,4 +1,4 @@
-## Requests sent to the server while using the extension
+## Requests Sent to the Server While Using the Extension
 
 On each supported anime streaming site you watch on:
 * A request is made to the server to retrieve the skip times. The MAL id and episode number is sent. This is an anonymous request. No identifiable user information is stored.
