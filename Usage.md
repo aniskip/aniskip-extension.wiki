@@ -22,7 +22,7 @@ The submit menu can be used to submit skip times. Upon opening the menu, the sta
 
 ![submit_menu](https://i.imgur.com/MQ7yoh2.gif)
 
-- You can fine-tune the start and end time using the forward and backward buttons. These buttons will seek the currently selected time (start time or end time) +- 0.25s. You can also use the keys `j` and `k` to move the selected time 0.25s forwards and backwards respectively. Using the shift key with `j` or `k` will move the currently selected time by 0.1s.
+- You can fine-tune the start and end time using the forward and backward buttons. These buttons will seek the currently selected time (start time or end time) +- 0.25s. You can also use the keys `j` and `l` to move the selected time 0.25s forwards and backwards respectively. Using the shift key with `j` or `l` will move the currently selected time by 0.1s.
 - The `preview` button shows you what the skip time will look like when auto skipped. Use this check the skip time before submission.
 - The `now` button will set the currently selected time to the current player time.
 - The `end` button will set the currently selected time to the ending of the episode.
