@@ -1,0 +1,1 @@
+Need help? Join the Aniskip [Discord](https://discord.gg/UqT55CbrbE).
