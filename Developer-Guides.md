@@ -4,7 +4,7 @@ In order to add page support, you will need to create a new [`Page`](https://git
 Adding page support consists of:
    1. Creating a new folder with the name of the page you want to support in the [`pages`](https://github.com/lexesjan/typescript-aniskip-extension/tree/main/src/pages) folder
    1. Creating an `index.ts` file containing an implementation of the [`Page`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/types/page_type.ts) class
-   1. Creating a `metadata.json` file and adding the page URLs of the page
+   1. Creating a `metadata.json` file and adding the page URLs
    1. Registering the new page in the [`PageFactory`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/pages/page_factory.ts) class
 
 ### Creating the Page class
@@ -39,6 +39,6 @@ The `getIdentifier()` is used to query the MALSync API. It has to be in the form
 
 The `getRawEpisodeNumber()` is used to retrieve the skip time for a specific episode. This is also generally found in the URL e.g. [AniMixPlay](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/animixplay/index.ts#L16). This is the most common and easiest case, but they can also be found on the page and can be retrieved using document query selectors. We should always prefer getting the episode number in the URL as it is the most stable. If it is not available, you can other methods of getting the episode number.
 
-// TODO Adding the Page URLs of the Page
+// TODO Adding the Page URLs
 
 // TODO Registering the New Page
