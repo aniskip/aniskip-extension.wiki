@@ -59,4 +59,35 @@ The completed example `metadata.json` would look like the following:
 
 If the page domain changes, simply add more domains in the `page_urls` array.
 
-// TODO: Registering the New Page
+### Registering the New Page
+This is the final step in adding a new page. In the [PageFactory](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/pages/page_factory.ts) class, you should add a new case in the switch statement and instantiate your new page class. Try to keep the imports and the switch statement alphabetical.
+
+For example, adding `Example` page with `https://www.example.com` as the domain would look like the following:
+```typescript
+import { getDomainName } from '../utils/string_utils';
+...
+import Example from './Example';
+...
+
+class PageFactory {
+  /**
+   * Obtains the page object from the domain
+   * @param pathname Provider's url path
+   * @param hostname Provider's host
+   */
+  static getPage(pathname: string, hostname: string) {
+    const domainName = getDomainName(hostname);
+
+    switch (domainName) {
+      ...
+      case 'Example':
+        return new Example(hostname, pathname, document);
+      ...
+      default:
+        throw new Error(`Page ${hostname} not supported`);
+    }
+  }
+}
+
+export default PageFactory;
+```
