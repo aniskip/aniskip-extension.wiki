@@ -33,12 +33,12 @@ class PageName extends BasePage {
 }
 ```
 
-The `getTitle()` is used as a backup to MALSync's API. If the anime information cannot be found using the MALSync API, this title will be used to search the AniList database for possible matches. This title should be the title with spaces and can be in English or Romanized Japanese. In general this can be found somewhere on the page and you would use document query selectors to retrieve the title. Ensure that this title does not include the episode number in it e.g. '... Episode 10'.
+The `getTitle()` is used as a backup to MALSync's API. If the anime information cannot be found using the MALSync API, this title will be used to search the AniList database for possible matches. This title should be the title with spaces and can be in English or Romanized Japanese. In general this can be found somewhere on the page and you would use document query selectors to retrieve the title. Ensure that this title does not include the episode number in it e.g. `... Episode 10`.
 
-The `getIdentifier()` is used to query the MALSync API. It has to be in the form which MALSync uses. If you are unsure what the identifier looks like for the page you want to support, you can take a look at the [database](https://github.com/MALSync/MAL-Sync-Backup/tree/master/data/myanimelist/anime) backup. In general, the identifier can be found in the URL of the website but this is not always the case.
+The `getIdentifier()` is used to query the MALSync API. It has to be in the form which MALSync uses. If you are unsure what the identifier looks like for the page you want to support, you can take a look at the [database](https://github.com/MALSync/MAL-Sync-Backup/tree/master/data/myanimelist/anime) backup. In general, the identifier can be found in the URL of the website e.g. [AniMixPlay](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/animixplay/index.ts#L12). However, this is not always the case e.g. [Crunchyroll](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/crunchyroll/index.ts#L4) where the identifier comes from the title and it is URL encoded twice.
 
 // TODO `getRawEpisodeNumber()`
 
-// TODO Adding the Page URLs of the Ppage
+// TODO Adding the Page URLs of the Page
 
 // TODO Registering the New Page
