@@ -94,3 +94,12 @@ export default PageFactory;
 
 ### Provider Name
 When calling the MALSync API, the provider name i.e. the name of the the website you're watching on, is used to find the MAL ID. Generally the provider name is the domain name with the first letter capitalised. If this is not the case, you can override this behaviour by setting the provider name class member. For example, [Animepahe](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/animepahe/index.ts#L8).
+
+### Troubleshooting
+After completing the previous steps, the Aniskip player buttons and skip time indicators should be injected on to the page. If not, take a look at the following troubleshooting steps.
+
+#### Error: Page {pageName} not supported
+This error is found in the console. This happens if the `page_urls` has been successfully added but the [`PageFactory`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/pages/page_factory.ts) class is not correctly instantiating the newly created page class. Double check that the switch statement has a case for the new page class.
+
+#### Aniskip Injection is not working
+If the player buttons are not being inject, this may indicate that players found on the page are not supported. You can check if the [background page](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/background_script.ts) is making network requests to the MALSync or Aniskip API. You can do this by opening the Chrome / Firefox DevTools in the `background page` and opening the `Network` tab. If network calls are being made, this means that player domain is present in the `metadata.json` of the supported player but either the styles or the document query selectors used are incorrect.
