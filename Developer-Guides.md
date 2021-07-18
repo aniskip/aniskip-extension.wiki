@@ -39,6 +39,17 @@ The `getIdentifier()` is used to query the MALSync API. It has to be in the form
 
 The `getRawEpisodeNumber()` is used to retrieve the skip time for a specific episode. This is also generally found in the URL e.g. [AniMixPlay](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/animixplay/index.ts#L16). This is the most common and easiest case, but they can also be found on the page and can be retrieved using document query selectors. We should always prefer getting the episode number in the URL as it is the most stable. If it is not available, you can other methods of getting the episode number.
 
-// TODO Adding the Page URLs
+### Adding the Page URLs
+// TODO: Finish writing 
 
-// TODO Registering the New Page
+You should create a `metadata.json` in the same folder you created the [`Page`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/types/page_type.ts) class. This `json` file should adhere to the following interface.
+
+```typescript
+interface Metadata {
+  page_urls: string[];
+}
+```
+
+The `page_urls` property contains all of the possible domains that the website uses. For example if the website's domain is `https://example.com` and the streams appear in the `/watch` endpoint, then you would add the `*://example.com/watch/*` in this property.
+
+// TODO: Registering the New Page
