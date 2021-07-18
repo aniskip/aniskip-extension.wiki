@@ -37,7 +37,7 @@ The `getTitle()` is used as a backup to MALSync's API. If the anime information 
 
 The `getIdentifier()` is used to query the MALSync API. It has to be in the form which MALSync uses. If you are unsure what the identifier looks like for the page you want to support, you can take a look at the [database](https://github.com/MALSync/MAL-Sync-Backup/tree/master/data/myanimelist/anime) backup. In general, the identifier can be found in the URL of the website e.g. [AniMixPlay](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/animixplay/index.ts#L12). However, this is not always the case e.g. [Crunchyroll](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/crunchyroll/index.ts#L4) where the identifier comes from the title and it is URL encoded twice.
 
-// TODO `getRawEpisodeNumber()`
+The `getRawEpisodeNumber()` is used to retrieve the skip time for a specific episode. This is also generally found in the URL e.g. [AniMixPlay](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/animixplay/index.ts#L16). This is the most common and easiest case, but they can also be found on the page and can be retrieved using document query selectors. We should always prefer getting the episode number in the URL as it is the most stable. If it is not available, you can other methods of getting the episode number.
 
 // TODO Adding the Page URLs of the Page
 
