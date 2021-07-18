@@ -1,0 +1,38 @@
+## Adding Page Support
+In order to add page support, you will need to create a new [`Page`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/types/page_type.ts) class in the [`pages`](https://github.com/lexesjan/typescript-aniskip-extension/tree/main/src/pages) folder. This [`Page`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/types/page_type.ts) class is mainly used to detect the anime and the episode. You can use the other implemented pages for completed examples.
+
+Adding page support consists of:
+   1. Creating a new folder with the name of the page you want to support in the [`pages`](https://github.com/lexesjan/typescript-aniskip-extension/tree/main/src/pages) folder
+   1. Creating an `index.ts` file containing an implementation of the [`Page`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/types/page_type.ts) class
+   1. Creating a `metadata.json` file and adding the page URLs of the page
+   1. Registering the new page in the [`PageFactory`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/pages/page_factory.ts) class
+
+### Creating the Page class
+The [`Page`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/types/page_type.ts) interface outlines all the methods which are used when detecting the anime and episode number used to retrieve the skip times. The [`BasePage`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/pages/base_page.ts) class implements the [`applyRules()`](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/base_page.ts#L37) and [`getMalId()`](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/base_page.ts#L75) functions. You must extend the [`BasePage`](https://github.com/lexesjan/typescript-aniskip-extension/blob/main/src/pages/base_page.ts) class and implement the `getTitle()`, `getIdentifier()` and `getRawEpisodeNumber()` functions.
+
+The general layout of a page class will look like the following:
+```typescript
+import BasePage from '../base_page';
+
+class PageName extends BasePage {
+  constructor(hostname: string, pathname: string, document: Document) {
+    super(hostname, pathname, document);
+  }
+
+  getTitle() {
+    ...
+  }
+
+  getIdentifier() {
+    ...
+  }
+
+  getRawEpisodeNumber() {
+    ...
+  }
+}
+```
+
+The `getTitle()` is used as a backup to MALSync's API. If the anime information cannot be found using the MALSync API, this title will be used to search the AniList database for possible matches. This title should be the title with spaces and can be in English or Romanized Japanese. In general this can be found somewhere on the page and you would use document query selectors to retrieve the title. Ensure that this title does not include the episode number in it e.g. '... Episode 10'.
+
+The `getIdentifier()` is used to query the MALSync API. It has to be in the form which MALSync uses. If you are unsure what the identifier looks like for the page you want to support, you can take a look at the [database](https://github.com/MALSync/MAL-Sync-Backup/tree/master/data/myanimelist/anime) backup. In general, the identifier can be found in the URL of the website but this is not always the case.
