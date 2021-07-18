@@ -33,7 +33,7 @@ class PageName extends BasePage {
 }
 ```
 
-The `getTitle()` is used as a backup to MALSync's API. If the anime information cannot be found using the MALSync API, this title will be used to search the AniList database for possible matches. This title should be the title with spaces and can be in English or Romanized Japanese. In general this can be found somewhere on the page and you would use document query selectors to retrieve the title. Ensure that this title does not include the episode number in it e.g. `... Episode 10`.
+The `getTitle()` is used as a backup to MALSync's API. If the anime information cannot be found using the MALSync API, this title will be used to search the AniList database for possible matches. This title should be the title with spaces and can be in English or Romanised Japanese. In general this can be found somewhere on the page and you would use document query selectors to retrieve the title. Ensure that this title does not include the episode number in it e.g. `... Episode 10`.
 
 The `getIdentifier()` is used to query the MALSync API. It has to be in the form which MALSync uses. If you are unsure what the identifier looks like for the page you want to support, you can take a look at the [database](https://github.com/MALSync/MAL-Sync-Backup/tree/master/data/myanimelist/anime) backup. In general, the identifier can be found in the URL of the website e.g. [AniMixPlay](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/animixplay/index.ts#L12). However, this is not always the case e.g. [Crunchyroll](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/crunchyroll/index.ts#L4) where the identifier comes from the title and it is URL encoded twice.
 
@@ -91,3 +91,11 @@ class PageFactory {
 
 export default PageFactory;
 ```
+
+### Provider Name
+When calling the MALSync API, the provider name i.e. the name of the the website you're watching on, is used to find the MAL ID. Generally the provider name is the domain name with the first letter capitalised. If this is not the case, you can override this behaviour by setting the provider name class member. For example, [Animepahe](https://github.com/lexesjan/typescript-aniskip-extension/blob/d9e1760101843d641787aef37f75887ff73498b3/src/pages/animepahe/index.ts#L8).
+
+### Troubleshooting
+After completing the previous steps, the Aniskip player buttons and skip time indicators should be injected on to the page. If not, take a look at the following troubleshooting steps.
+
+#### 
