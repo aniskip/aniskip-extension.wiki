@@ -48,7 +48,7 @@ interface Metadata {
 }
 ```
 
-The `page_urls` property contains all of the possible domains that the website uses. For example if the website's domain is `https://example.com` and the streams appear in the `/watch` endpoint, then you would add the `*://example.com/watch/*` in this property.
+The `page_urls` property contains all of the possible domains that the website uses. For example if the website's domain is `https://example.com` and the streams appear in the `/watch` endpoint, then you would add the `*://example.com/watch/*` in this property. The page URLs should adhere to the [match patterns](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Match_patterns) specification.
 
 The completed example `metadata.json` would look like the following:
 ```json
