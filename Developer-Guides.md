@@ -31,6 +31,8 @@ class PageName extends BasePage {
     ...
   }
 }
+
+export default PageName;
 ```
 
 The `getTitle()` is used as a backup to MALSync's API. If the anime information cannot be found using the MALSync API, this title will be used to search the AniList database for possible matches. This title should be the title with spaces and can be in English or Romanised Japanese. In general this can be found somewhere on the page and you would use document query selectors to retrieve the title. Ensure that this title does not include the episode number in it e.g. `... Episode 10`.
@@ -80,7 +82,7 @@ class PageFactory {
 
     switch (domainName) {
       ...
-      case 'Example':
+      case 'example':
         return new Example(hostname, pathname, document);
       ...
       default:
