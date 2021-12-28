@@ -26,4 +26,5 @@ If you'd like to request support for a website, create an issue [here](https://g
 | AniMixPlay  | Plyr, Video.js, JW Player |
 | Crunchyroll | Crunchyroll Player        |
 | Gogoanime   | JW Player, Plyr, Video.js |
+| Neko-sama   | Video.js                  |
 | Twistmoe    | Twistmoe Player           |
