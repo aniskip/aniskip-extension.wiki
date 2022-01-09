@@ -28,3 +28,4 @@ If you'd like to request support for a website, create an issue [here](https://g
 | Gogoanime   | JW Player, Plyr, Video.js |
 | Neko-sama   | Video.js                  |
 | Twistmoe    | Twistmoe Player           |
+| Zoro        | JW Player, Plyr           |
