@@ -1,7 +1,7 @@
 ## Requests Sent to the Server While Using the Extension
 
 On each supported anime streaming site you watch on:
-* A request is made to the server to retrieve the skip times. The MAL id and episode number is sent. This is an anonymous request. No identifiable user information is stored.
+* A request is made to the server to retrieve the skip times. The MAL id, episode number and episode length is sent. This is an anonymous request. No identifiable user information is stored.
 * On submission of a skip time, the MAL id, episode number, provider name of the stream, start time, end time, the length of the episode and a randomly generated user ID (UUID v4) is sent. The length of the episode is used to provide an offset for the skip time (different streaming sites may include intros or exclude them). The randomly generated user ID is used to prevent spammers.
 * On vote of a skip time, the vote action i.e. `upvote` or `downvote` is stored.
 
