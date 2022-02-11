@@ -16,7 +16,7 @@ import { BasePage } from '../base-page';
 import { Metadata } from '../base-page.types';
 import metadata from './metadata.json';
 
-class PageName extends BasePage {
+export class PageName extends BasePage {
   static getMetadata(): Metadata {
     return metadata;
   }
@@ -33,8 +33,6 @@ class PageName extends BasePage {
     ...
   }
 }
-
-export default PageName;
 ```
 
 The `getMetadata()` used to identify which [`Page`](https://github.com/lexesjan/typescript-aniskip-extension/blob/58d3246a88f4adf79658309249c37664715fe95f/src/pages/base-page.types.ts#L5) class should be instantiated in the [`PageFactory.getPage()`](https://github.com/lexesjan/typescript-aniskip-extension/blob/58d3246a88f4adf79658309249c37664715fe95f/src/pages/page-factory.ts#L32) function.
