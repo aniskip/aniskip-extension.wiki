@@ -20,6 +20,7 @@ If you'd like to request support for a website, create an issue [here](https://g
 
 | Website     | Players Supported         |
 |-------------|---------------------------|
+| AnimeGO     | JW Player, Flowplayer     |
 | 4Anime      | Video.js                  |
 | 9Anime      | JW Player, Plyr           |
 | animepahe   | Plyr                      |
